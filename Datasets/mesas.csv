@@ -1,0 +1,6 @@
+id;capacidad;ocupada;num_personas;hay_ninos;hay_jovenes
+M1;6;true;5;true;false
+M2;4;true;4;false;false
+M3;4;true;3;false;true
+M4;2;true;2;false;false
+M5;10;false;0;false;false

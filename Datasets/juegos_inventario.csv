@@ -1,0 +1,7 @@
+id;nombre;categoria;tipo;min_jugadores;max_jugadores;edad_min;estado;es_dificil;precio_venta
+G01;Twister;Acción;PRESTAMO;2;4;6;Bueno;false;0
+G02;Jenga;Acción;PRESTAMO;1;8;6;Bueno;false;0
+G03;Parqués;Tablero;PRESTAMO;2;4;5;Nuevo;false;0
+G04;Catan;Tablero;PRESTAMO;3;4;10;Bueno;true;0
+G05;Uno;Cartas;VENTA;2;10;7;Nuevo;false;45000
+G06;Poker;Cartas;PRESTAMO;2;10;18;Bueno;false;0

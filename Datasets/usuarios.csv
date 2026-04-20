@@ -1,0 +1,6 @@
+login;password;rol;nombre;puntos_fidelidad;juegos_conocidos
+admin01;pass123;ADMIN;Administrador General;0;
+mesero01;pass456;MESERO;Juan Mesero;0;Parqués,Uno
+mesero02;pass789;MESERO;Ana Mesera;0;Jenga,Twister
+cocinero01;cook123;COCINERO;Carlos Chef;0;
+cliente01;client123;CLIENTE;Maria Lopez;500;

@@ -1,0 +1,5 @@
+id;nombre;categoria;subcategoria;precio_base;es_caliente;es_alcoholica;alergenos
+P01;Chocolate Caliente;Bebida;Caliente;8500;true;false;Lactosa
+P02;Cerveza Club;Bebida;Fría;12000;false;true;Gluten
+P03;Muffin de Arándanos;Pastelería;Dulce;6000;false;false;Gluten,Huevo
+P04;Té Chai;Bebida;Caliente;7500;true;false;Ninguno
